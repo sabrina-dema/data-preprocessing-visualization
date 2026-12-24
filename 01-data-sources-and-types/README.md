@@ -268,3 +268,9 @@ When inspecting a tibble in R, each column displays one of **seven standard data
 * **Sampling Technique & Justification:** **Stratified random sampling** (stratified by district—city center vs. suburban areas—and age group). Because transit frequency, commute distances, and car ownership vary sharply across neighborhoods, stratification guarantees proportional representation of every area.
 * **Proposed Sample Size:** **400 respondents** ($n = 400$). This size provides a strong balance between precision (roughly a 5% margin of error at 95% confidence) and practical cost, while keeping key subgroups above $n \ge 30$ for comparative analysis.
 * **Main Risk of Bias:** **Selection / coverage bias** — for example, administering the survey only at bus stops would exclude residents who never use public transport, while sharing an online form only on social media would underrepresent older residents.
+
+---
+
+## 7. Practical R / RStudio Examples
+
+Runnable R illustrations covering tidy tibbles, all seven `tidyverse` variable types, nominal vs. ordinal factors, messy questionnaire inputs, random sampling, and variable-appropriate `ggplot2` charts are available in [`examples.R`](./examples.R).
